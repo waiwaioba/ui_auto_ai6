@@ -1,0 +1,14 @@
+{
+  "order001": {
+    "account": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "product_name": "Sauce Labs Backpack",
+    "customer": {
+      "first_name": "Test",
+      "last_name": "User",
+      "postal_code": "12345"
+    }
+  }
+}

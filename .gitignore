@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+logs/*
+!logs/.gitkeep
+reports/*
+!reports/.gitkeep
+testdata/auth/*
+!testdata/auth/.gitkeep
+
+# 本地调试产物（不属于测试框架源码）
+.playwright-cli/
+.playwright-mcp/
+/order-*.yml
+/order-inspect.js
+/order-report-preview.png
+
+# 本地环境配置与凭据
+.env
+.env.*
+!.env.example
