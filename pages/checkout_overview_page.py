@@ -13,13 +13,21 @@ class CheckoutOverviewPage(BasePage):
         self._page_title = page.get_by_text("Checkout: Overview", exact=True)
         self._product_names = page.locator('[data-test="inventory-item-name"]')
         self._finish_button = page.get_by_role("button", name="Finish", exact=True)
+        self._cancel_button = page.get_by_role("button", name="Cancel", exact=True)
 
     def submit_order(self) -> None:
         self.actions.click(self._finish_button, description="提交订单按钮")
 
+    def cancel_order(self) -> None:
+        self.actions.click(self._cancel_button, description="取消订单按钮")
+
     @property
     def product_names(self) -> Locator:
         return self._product_names
+
+    @property
+    def cancel_button(self) -> Locator:
+        return self._cancel_button
 
     @property
     def page_title(self) -> Locator:
